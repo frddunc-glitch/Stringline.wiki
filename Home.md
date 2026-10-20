@@ -17,7 +17,7 @@ In the app, **Help ▸ User guide** opens this guide, and **F1** opens the page 
 
 **Using the graph**
 
-5. [Reading the graph](reading-the-graph)
+5. [Reading the graph](reading-the-graph): the lines, moving around, and boards (split view and board windows)
 6. [Re-planning](re-planning): grips, nudges, the right-click menu and undo
 7. [Disruptions and notes](disruptions-and-notes)
 8. [Conflicts and suggestions](conflicts-and-suggestions)
@@ -27,7 +27,7 @@ In the app, **Help ▸ User guide** opens this guide, and **F1** opens the page 
 **Keeping your work**
 
 11. [Sessions, recordings and review](sessions-and-review)
-12. [Exports and reports](exports-and-reports)
+12. [Exports and reports](exports-and-reports): pictures, PDFs, multi-page plots and CSV
 
 **Reference**
 
