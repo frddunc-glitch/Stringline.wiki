@@ -36,6 +36,7 @@ In the app, **Help ▸ User guide** opens this guide, and **F1** opens the page 
 15. [Glossary](glossary)
 16. [Keyboard and mouse](keyboard-and-mouse)
 17. [Further reading](further-reading)
+18. [Privacy](privacy): what Stringline stores, what it sends, and how to remove it
 
 ## Five-minute start
 

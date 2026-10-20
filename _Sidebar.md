@@ -17,3 +17,4 @@
 - [Glossary](glossary)
 - [Keyboard and mouse](keyboard-and-mouse)
 - [Further reading](further-reading)
+- [Privacy](privacy)
