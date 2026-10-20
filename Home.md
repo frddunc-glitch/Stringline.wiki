@@ -1,1 +1,51 @@
-Welcome to the Stringline wiki!
+# Stringline user guide
+
+Stringline draws a live train graph (time against distance) for a running [SimSig](https://www.simsig.co.uk/) simulation, and helps you re-plan late services around delays and disruptions, in the style of an Electronic Train Graph. It reads the sim through SimSig's Interface Gateway. It only reads: it never sets routes or moves trains in the sim.
+
+![Stringline showing Waterloo, with a train selected and a conflict picked](images/main-window.png)
+
+In the app, **Help ▸ User guide** opens this guide, and **F1** opens the page for the panel or window you are in. Both work without a network.
+
+## Contents
+
+**Getting going**
+
+1. [Installing](installing)
+2. [Turning on the Interface Gateway](gateway)
+3. [Connecting](connecting): single player, payware sims and multiplayer
+4. [Timetables and profiles](timetables-and-profiles)
+
+**Using the graph**
+
+5. [Reading the graph](reading-the-graph)
+6. [Re-planning](re-planning): grips, nudges, the right-click menu and undo
+7. [Disruptions and notes](disruptions-and-notes)
+8. [Conflicts and suggestions](conflicts-and-suggestions)
+9. [The regulation list](regulation)
+
+**Keeping your work**
+
+10. [Sessions, recordings and review](sessions-and-review)
+11. [Exports and reports](exports-and-reports)
+
+**Reference**
+
+12. [Settings](settings)
+13. [Troubleshooting and logs](troubleshooting)
+14. [Glossary](glossary)
+15. [Keyboard and mouse](keyboard-and-mouse)
+16. [Further reading](further-reading)
+
+## Five-minute start
+
+1. In SimSig, tick **Interface Gateway** in the options when you start the sim ([how](gateway)).
+2. In Stringline, choose **Session ▸ Connect to SimSig…** (F5) and press **Connect**.
+3. When the sim's name arrives, pick its timetable in the bar above the graph and press **Load**.
+4. Watch the trains run. Hover over anything to see what it is; click a train to select it.
+5. To re-plan a late train, select it and drag one of its square grips ([how](re-planning)).
+
+No sim to hand? Choose **Session ▸ Open replay…** (Ctrl+O) and play a recording. The source code's `tests/fixtures` folder has `waterloo-4x.sslog` with `waterloo 2010.WTT` to try.
+
+## About this guide
+
+The guide is kept with Stringline's source, in `docs/user-guide`, and copied to the project's [wiki](https://github.com/frddunc-glitch/Stringline/wiki). Corrections are welcome on the [issue tracker](https://github.com/frddunc-glitch/Stringline/issues). Railway words are used as SimSig uses them: the [glossary](glossary) explains them.

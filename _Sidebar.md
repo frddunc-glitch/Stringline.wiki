@@ -1,0 +1,18 @@
+**[Stringline user guide](Home)**
+
+- [Installing](installing)
+- [Turning on the Interface Gateway](gateway)
+- [Connecting](connecting)
+- [Timetables and profiles](timetables-and-profiles)
+- [Reading the graph](reading-the-graph)
+- [Re-planning](re-planning)
+- [Disruptions and notes](disruptions-and-notes)
+- [Conflicts and suggestions](conflicts-and-suggestions)
+- [The regulation list](regulation)
+- [Sessions, recordings and review](sessions-and-review)
+- [Exports and reports](exports-and-reports)
+- [Settings](settings)
+- [Troubleshooting and logs](troubleshooting)
+- [Glossary](glossary)
+- [Keyboard and mouse](keyboard-and-mouse)
+- [Further reading](further-reading)
