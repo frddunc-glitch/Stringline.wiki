@@ -1,5 +1,6 @@
 **[Stringline user guide](Home)**
 
+- [Assist: route requests and interposing](assist)
 - [Installing](installing)
 - [Turning on the Interface Gateway](gateway)
 - [Connecting](connecting)
