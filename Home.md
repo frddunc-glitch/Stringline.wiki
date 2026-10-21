@@ -14,29 +14,30 @@ In the app, **Help ▸ User guide** opens this guide, and **F1** opens the page 
 2. [Turning on the Interface Gateway](gateway)
 3. [Connecting](connecting): single player, payware sims and multiplayer
 4. [Timetables and profiles](timetables-and-profiles)
+5. [Signal places and sharing a profile](signal-places)
 
 **Using the graph**
 
-5. [Reading the graph](reading-the-graph): the lines, moving around, and boards (split view and board windows)
-6. [Re-planning](re-planning): grips, nudges, the right-click menu and undo
-7. [Disruptions and notes](disruptions-and-notes)
-8. [Conflicts and suggestions](conflicts-and-suggestions)
-9. [The regulation list](regulation)
-10. [Assist](assist): route requests and interposing, off unless you turn it on
+6. [Reading the graph](reading-the-graph): the lines, moving around, and boards (split view and board windows)
+7. [Re-planning](re-planning): grips, nudges, the right-click menu and undo
+8. [Disruptions and notes](disruptions-and-notes)
+9. [Conflicts and suggestions](conflicts-and-suggestions)
+10. [The regulation list](regulation)
+11. [Assist](assist): route requests and interposing, off unless you turn it on
 
 **Keeping your work**
 
-11. [Sessions, recordings and review](sessions-and-review)
-12. [Exports and reports](exports-and-reports): pictures, PDFs, multi-page plots and CSV
+12. [Sessions, recordings and review](sessions-and-review)
+13. [Exports and reports](exports-and-reports): pictures, PDFs, multi-page plots and CSV
 
 **Reference**
 
-13. [Settings](settings)
-14. [Troubleshooting and logs](troubleshooting)
-15. [Glossary](glossary)
-16. [Keyboard and mouse](keyboard-and-mouse)
-17. [Further reading](further-reading)
-18. [Privacy](privacy): what Stringline stores, what it sends, and how to remove it
+14. [Settings](settings)
+15. [Troubleshooting and logs](troubleshooting)
+16. [Glossary](glossary)
+17. [Keyboard and mouse](keyboard-and-mouse)
+18. [Further reading](further-reading)
+19. [Privacy](privacy): what Stringline stores, what it sends, and how to remove it
 
 ## Five-minute start
 

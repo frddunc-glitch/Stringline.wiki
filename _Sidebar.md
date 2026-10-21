@@ -5,6 +5,7 @@
 - [Turning on the Interface Gateway](gateway)
 - [Connecting](connecting)
 - [Timetables and profiles](timetables-and-profiles)
+- [Signal places and sharing a profile](signal-places)
 - [Reading the graph](reading-the-graph)
 - [Re-planning](re-planning)
 - [Disruptions and notes](disruptions-and-notes)
