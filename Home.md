@@ -30,14 +30,18 @@ In the app, **Help ▸ User guide** opens this guide, and **F1** opens the page 
 12. [Sessions, recordings and review](sessions-and-review)
 13. [Exports and reports](exports-and-reports): pictures, PDFs, multi-page plots and CSV
 
+**Writing timetables**
+
+14. [The timetable editor](timetable-editor): drafts, the trip grid, checks before SimSig, and saving new versions
+
 **Reference**
 
-14. [Settings](settings)
-15. [Troubleshooting and logs](troubleshooting)
-16. [Glossary](glossary)
-17. [Keyboard and mouse](keyboard-and-mouse)
-18. [Further reading](further-reading)
-19. [Privacy](privacy): what Stringline stores, what it sends, and how to remove it
+15. [Settings](settings)
+16. [Troubleshooting and logs](troubleshooting)
+17. [Glossary](glossary)
+18. [Keyboard and mouse](keyboard-and-mouse)
+19. [Further reading](further-reading)
+20. [Privacy](privacy): what Stringline stores, what it sends, and how to remove it
 
 ## Five-minute start
 

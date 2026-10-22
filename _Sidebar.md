@@ -13,6 +13,7 @@
 - [The regulation list](regulation)
 - [Sessions, recordings and review](sessions-and-review)
 - [Exports and reports](exports-and-reports)
+- [The timetable editor](timetable-editor)
 - [Settings](settings)
 - [Troubleshooting and logs](troubleshooting)
 - [Glossary](glossary)
